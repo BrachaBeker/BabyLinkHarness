@@ -1,0 +1,8 @@
+requests==2.32.5
+truststore==0.10.5
+python-dotenv==1.2.4
+tzdata==2025.2
+pytest==8.4.2
+langsmith==0.16.0
+claude-agent-sdk==0.2.188
+google-genai==3.6.1
